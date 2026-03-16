@@ -1,0 +1,35 @@
+[
+  {
+    "numeroPoliza": "POL-001",
+    "tipo": "INDIVIDUAL",
+    "estado": "NUEVA",
+    "fechaInicio": "2026-01-01",
+    "fechaFin": "2027-01-01",
+    "mesesVigencia": 12,
+    "canonMensual": 500000,
+    "prima": 6000000,
+    "fechaCreacion": "2026-03-15T10:00:00"
+  },
+  {
+    "numeroPoliza": "POL-002",
+    "tipo": "COLECTIVA",
+    "estado": "NUEVA",
+    "fechaInicio": "2026-02-01",
+    "fechaFin": "2027-02-01",
+    "mesesVigencia": 12,
+    "canonMensual": 700000,
+    "prima": 8400000,
+    "fechaCreacion": "2026-03-15T10:00:00"
+  },
+  {
+    "numeroPoliza": "POL-003",
+    "tipo": "INDIVIDUAL",
+    "estado": "NUEVA",
+    "fechaInicio": "2026-03-01",
+    "fechaFin": "2027-03-01",
+    "mesesVigencia": 12,
+    "canonMensual": 450000,
+    "prima": 5400000,
+    "fechaCreacion": "2026-03-15T10:00:00"
+  }
+]
